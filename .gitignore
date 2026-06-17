@@ -1,0 +1,21 @@
+# Environment (contains API keys)
+.env
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Runtime data (user-specific)
+market_service/data/latest_snapshot.json
+market_service/data/latest_event.json
+trade_memory/trade_state.json
+trade_memory/trade_journal.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
